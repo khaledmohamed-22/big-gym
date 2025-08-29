@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <style>
+       
+       body {
+            font-family: Arial, sans-serif;
+            background-image: url('Default_gym_background_3.jpg'); /* Background image */
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: #fff; /* White text color */
+            margin: 42px;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .form-container {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        form {
+            width: 45%;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent white background */
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(204, 193, 193, 0.1); /* White shadow */
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: rgb(255, 255, 255); /* Yellow label text color */
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid rgb(255, 255, 255); /* Yellow border color */
+            border-radius: 5px;
+            box-sizing: border-box;
+            background-color: rgba(202, 182, 182, 0.5); /* Semi-transparent white background */
+            color: rgb(255, 255, 255); /* White text color */
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgb(255, 255, 255); /* Yellow border color */
+            margin: 20px 0;
+        }
+
+        input[type="submit"] {
+            width: 80px;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(246, 248, 246); /* Yellow button color */
+            color: #000; /* Black text color */
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: rgb(228, 228, 1); /* Darker yellow hover color */
+        }
+        .bb{
+
+margin-top: 75px;
+margin-left: 80px;
+
+        }
+        .pp{
+
+            margin-left: 80px;
+
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Admin Page</h1>
+    <div class="form-container">
+        <form action="hamada.php" method="post">
+            <label for="E_Name">Employee Name</label>
+            <input type="text" name="E_Name" placeholder="Enter employee name" required>
+            <label for="E_ID">Employee ID</label>
+            <input type="password" name="E_ID" placeholder="Enter employee ID" required>
+            <label for="E_Number">Phone Number</label>
+            <input type="text" name="E_Number" placeholder="Enter phone number">
+            <label for="E_Shift">Employee Shift</label>
+            <input type="text" name="E_Shift" placeholder="Enter employee shift">
+            <input type="submit" name="employee" value="Add"class="bb">
+            <input type="submit" name="update_em" value="Update"class="bb" >
+            <input type="submit" name="delet_em" value="Delete" class="bb">
+        </form>
+        
+        <form action="hamada.php" method="post">
+            <label for="S_Code">Supplement Code</label>
+            <input type="text" name="S_Code" placeholder="Enter supplement code" required>
+            <label for="S_Name">Supplement Name</label>
+            <input type="text" name="S_Name" placeholder="Enter supplement name">
+            <label for="S_Brand">Supplement Brand</label>
+            <input type="text" name="S_Brand" placeholder="Enter supplement brand">
+            <label for="S_Price">Supplement Price</label>
+            <input type="text" name="S_Price" placeholder="Enter supplement price">
+            <label for="S_Quantity">Supplement Quantity</label>
+            <input type="text" name="S_Quantity" placeholder="Enter supplement quantity">
+            <input type="submit" name="add_sub" value="Add" class="pp">
+            <input type="submit" name="update_sub" value="Update" class="pp" >
+            <input type="submit" name="delet_sup" value="Delete" class="pp">
+             
+
+        </form>
+    </div>
+</body>
+</html>

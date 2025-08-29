@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #252020;
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            color: rgb(255, 253, 253);
+        }
+
+        .form-container-wrapper {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .form-container {
+            width: 45%;
+            max-width: 500px;
+            background-color: rgba(10, 10, 9, 0.719);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="date"] {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 5px;
+            box-sizing: border-box;
+           background-color: rgba(253, 244, 244, 0.397);
+
+
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgb(0, 0, 0);
+            margin: 20px 0;
+        }
+
+        input[type="submit"] {
+            width: calc(50% - 5px);
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e8f713;
+        }
+
+        .con {
+            width: calc(33.3% - 5px);
+            margin-top: 20px;
+        }
+        body {
+    font-family: Arial, sans-serif;
+    background-image: url('Default_gym_background_1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Now in the Employee Page</h1>
+    <div class="form-container-wrapper">
+        <div class="form-container">
+            <form action="hamada.php" method="post">
+                <label for="C_Name">User Name</label>
+                <input type="text" name="C_Name" placeholder="Enter your name" required>
+                <label for="C_ID">Password</label>
+                <input type="password" name="C_ID" placeholder="Enter your email" required>
+                <label for="C_Number">Phone Number</label>
+                <input type="text" name="C_Number" placeholder="Phone number">
+                <label for="C_Registration_Date">Registration Date</label>
+                <input type="date" name="C_Registration_Date" placeholder="Registration Date">
+                <label for="CE_ID">Coach ID</label>
+                <input type="text" name="CE_ID" placeholder="Coach ID">
+                <label for="time">Membership Duration :</label><br>
+                  
+                <select name="time">
+
+                    <option value="7 Days">7 Days</option>
+                    <option value="15 Days">15 Days</option>
+                    <option value="1 month">1 month</option>
+                    <option value="3 month">3 month</option>
+                    <option value="6 month">6 month</option>
+                    <option value="1 year">1 year</option>
+
+                </select>
+                <br>
+
+
+                <input type="submit" name="reg" value="Confirm" class="con">
+                <input type="submit" name="update_cus" value="Update" class="con">
+                <input type="submit" name="delet_cus" value="Delete" class="con">
+            </form>
+        </div>
+
+        <div class="form-container">
+            <form action="hamada.php" method="post">
+                <label for="S_Code">Supplement Code</label>
+                <input type="text" name="S_Code" placeholder="Enter the supplement code" required>
+                <label for="S_Name">Supplement Name</label>
+                <input type="text" name="S_Name" placeholder="Enter the supplement name">
+                <label for="S_Brand">Supplement Brand</label>
+                <input type="text" name="S_Brand" placeholder="Enter the supplement brand">
+                <label for="S_Price">Supplement Price</label>
+                <input type="text" name="S_Price" placeholder="Supplement Price">
+                <label for="S_Quantity">Supplement Quantity</label>
+                <input type="text" name="S_Quantity" placeholder="Supplement Quantity">
+                <input type="submit" name="add_sub" value="Add" class="con">
+                <input type="submit" name="update_sub" value="Update" class="con">
+                <input type="submit" name="delet_sup" value="Delete" class="con">
+            </form>
+        </div>
+    </div>
+</body>
+</html>
